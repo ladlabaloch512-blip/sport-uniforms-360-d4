@@ -25,8 +25,8 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-8px) rotate(-45de
 .searchbar{display:flex;gap:10px;margin:14px 0 20px}
 .searchbar input{flex:1;min-height:50px;padding:10px 14px;font:inherit;border:2px solid #93aed2;min-width:0}
 .searchbar button{min-height:50px;padding:10px 22px;background:var(--ink);color:#fff;border:none;font:inherit;font-weight:700;cursor:pointer}
-@keyframes d4in{from{opacity:.01;transform:translateY(10px)}to{opacity:1;transform:none}}
-@keyframes d4row{from{opacity:.01;transform:translateX(-14px)}to{opacity:1;transform:none}}
+@keyframes d4in{from{transform:translateY(10px)}to{transform:none}}
+@keyframes d4row{from{transform:translateX(-14px)}to{transform:none}}
 #home h1{animation:d4in .45s ease both}
 #home p{animation:d4in .45s ease .07s both}
 #home .searchbar{animation:d4in .45s ease .14s both}
@@ -77,6 +77,7 @@ section.block{padding:38px 0}
 .topbar .wa{display:none}
 }
 @media(max-width:759px){
+.topbar .brand{min-height:44px}
 a.textlink{display:inline-flex;align-items:center;min-height:44px}
 .foot-brand p a{display:inline-flex;align-items:center;min-height:44px}}
 
