@@ -75,4 +75,4 @@ function runSearch(){
 if(inp){inp.addEventListener('input',runSearch);
 document.querySelector('[data-search-form]').addEventListener('submit',function(e){e.preventDefault();runSearch();});}
 document.querySelectorAll('.sidebar a').forEach(function(a){a.addEventListener('click',function(){
-  document.querySelector('.sidebar').classList.remove('open');});});
+  document.querySelector('.sidebar').classList.remove('open');document.body.classList.remove('menu-open');});});
